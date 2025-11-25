@@ -1,0 +1,6 @@
+promises
+
+
+pending 
+resolve 
+reject 

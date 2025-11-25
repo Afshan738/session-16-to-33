@@ -1,0 +1,8 @@
+built in methods and user defined methods in js
+popups in js
+the need of alert ,confirm and prompt 
+DOM
+Learning how to interact  with html using js through DOM
+DOM tree
+QeurySelector
+changing color and font-size using js

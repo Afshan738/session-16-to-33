@@ -1,0 +1,8 @@
+loops in javascript 
+for-loop
+usage of loops
+printing table using loops
+loops with arrays
+real world working of loops in web dev...
+
+

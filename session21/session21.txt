@@ -1,0 +1,4 @@
+use of InnerHtml
+use of textContent
+HTML Events
+onClick,ondbclick,onMouseover,onMouseLeave,onMouseenter  

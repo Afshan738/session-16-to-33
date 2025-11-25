@@ -1,0 +1,20 @@
+functions and functions-types 
+ternary operator 
+arrays
+foreach method
+map method
+filter method
+find method
+arrays...just an overview
+call backs
+how to display data on web page after fetching from backend....
+
+
+
+
+
+
+
+
+
+

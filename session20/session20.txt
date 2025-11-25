@@ -1,0 +1,6 @@
+use of document.getlElementById
+use of document.getElementByclassName
+use of querySelectorAll
+
+
+

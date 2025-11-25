@@ -1,0 +1,12 @@
+foreach loop
+1)with anonymous function
+2)with fat arrow function
+
+map() method(the most important method in react)
+callbacks concept
+ 
+ternary operator 
+difference between the foreach and map
+real world example of implemetation of map
+
+
